@@ -37,4 +37,4 @@ Relationship between Domains:
 2. Insurance Plan and person has a many to many relationship.
 
 API to be used for this project is as follows:
-1. https://developer.betterdoctor.com
+1. https://developer.betterdoctor.com :: This Api provides the doctor information and insurance plan details. The Response given by this API is in JSON format.  
